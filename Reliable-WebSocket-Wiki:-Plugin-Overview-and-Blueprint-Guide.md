@@ -6,8 +6,6 @@ Plugin 1.0.1 · Updated 2026-10-19
 
 Reliable WebSocket exposes standard WebSocket client sessions to Unreal Engine Blueprints and C++. It supports text, JSON objects and binary messages, automatic reconnect, bounded unsent queues, optional application heartbeats and diagnostics. Uses include chat backends, live notifications, telemetry and custom realtime services.
 
-The verified target is **UE 5.6.1 / Windows 64-bit**. The descriptor targets UE 5.6 and retains its Beta flag. The “UE 5.6+” marketing badge is not a claim that every later release has been tested. Rebuild and validate source for other versions. Runtime uses the engine WebSockets module without Python, an external SDK or the other Reliable plugins.
-
 This is a client, not a server, Socket.IO implementation, MQTT client, replication framework or matchmaking system. You provide endpoints, credentials and application protocols. No prebuilt gameplay Blueprints or demo map are included; create the example assets below yourself.
 
 ## 2. Installation and preparation
