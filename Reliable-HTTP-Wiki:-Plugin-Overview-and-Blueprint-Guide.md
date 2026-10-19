@@ -6,8 +6,6 @@ Plugin 1.0.1 · Updated 2026-10-19
 
 Reliable HTTP provides HTTP(S) client requests, bounded scheduling, finite retries, cancellation, JSON conversion, optional authentication refresh, file uploads and bounded buffered downloads for Unreal Engine Blueprints and C++. Typical uses include REST APIs, configuration retrieval and communication with your own application backend.
 
-The verified environment is **UE 5.6.1 / Windows 64-bit**; the descriptor targets UE 5.6. The “UE 5.6+” marketing badge does not mean that every subsequent engine version has been compiled and tested. Rebuild and validate source for another engine version. The plugin works independently of the other Reliable plugins and has no runtime Python or mandatory cloud-service dependency.
-
 It does not provide a backend, Steam/EOS sessions, Actor replication, RPCs, resumable downloads or streamed large-file downloading. Blueprint APIs are exposed through C++ reflection. Example assets named `BP_...`, `WBP_...` and `S_...` below must be created by you; they are not prebuilt gameplay assets in the package.
 
 ## 2. Installation and Blueprint preparation
