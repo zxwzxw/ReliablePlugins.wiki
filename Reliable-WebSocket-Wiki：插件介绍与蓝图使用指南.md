@@ -6,8 +6,6 @@
 
 Reliable WebSocket 将标准 WebSocket 客户端会话接入 Unreal Engine 蓝图与 C++，支持文本、JSON 对象、二进制消息、自动重连、有界待发送队列、可选应用层心跳和诊断。适用于聊天后端、实时通知、仪表数据与自定义实时服务。
 
-当前验证为 **UE 5.6.1 / Windows 64 位**，描述文件面向 UE 5.6，且保留 Beta 标记。“UE 5.6+”宣传标签不等于已测试全部后续版本。其他版本需要源码构建及验证。运行时使用引擎 WebSockets 模块，不依赖 Python、外部 SDK 或另两款 Reliable 插件。
-
 这是客户端，不包含服务端、Socket.IO 协议、MQTT、Unreal Actor 复制或房间匹配。服务地址、鉴权、业务消息格式及订阅协议由项目提供。没有预制玩法 Blueprint 资产或演示关卡；下面的示例资产需自己创建。
 
 ## 2. 安装与准备
