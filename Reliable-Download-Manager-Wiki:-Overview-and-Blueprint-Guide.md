@@ -6,7 +6,6 @@ Plugin 1.0.1 · Updated 2026-10-19
 
 Reliable Download Manager provides streamed HTTP(S) file downloads, task queues, pause/resume, durable checkpoints, range validation, SHA-256 checks, speed/ETA and a native UMG progress widget. Applications can use it to organize downloads of their own models, configuration and resource files.
 
-The verified environment is **UE 5.6.1 / Windows 64-bit**. The descriptor targets UE 5.6 and retains its Beta flag. The “UE 5.6+” marketing badge does not establish testing of every later engine release. Rebuild and validate other versions. Runtime has no dependency on Python, an external download SDK or the other Reliable plugins.
 
 It does not provide a server, Pak mounting, extraction, patch installation, rollback, executable replacement or signed update-manifest verification. Blueprint APIs and the progress widget are native C++ features. Example gameplay Blueprint assets and maps below must be created by you.
 
